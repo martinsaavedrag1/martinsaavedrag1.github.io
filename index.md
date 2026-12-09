@@ -60,7 +60,6 @@ title: Inicio
       <span class="badge">Linux</span>
     </div>
   </div>
-</div>
 
   <div class="card">
     <div>
