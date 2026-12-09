@@ -62,6 +62,19 @@ title: Inicio
   </div>
 </div>
 
+  <div class="card">
+    <div>
+      <h3><a href="labs/blue-team-journey-lab.html">Blue Team: Sistemas, Redes y Detecci&oacute;n</a></h3>
+      <p>Integraci&oacute;n de soporte IT, redes TCP/IP, telemetr&iacute;a en VirtualBox y an&aacute;lisis defensivo.</p>
+    </div>
+    <div class="badges">
+      <span class="badge">Blue Team</span>
+      <span class="badge">Redes &amp; Sistemas</span>
+      <span class="badge">SIEM / IDS</span>
+    </div>
+  </div>
+</div>
+
 <h2 id="projects">Proyectos</h2>
 <div class="card-grid">
   <div class="card">
