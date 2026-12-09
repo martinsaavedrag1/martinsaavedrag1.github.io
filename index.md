@@ -7,5 +7,8 @@ title: Home
 
 Notas de ciberdefensa, laboratorios, write-ups y proyectos técnicos.
 
-- [Write-Ups y Labs — Surfer (SSRF)](writeups/surfer.md)
+## Write-Ups
+- [Surfer — Server-Side Request Forgery (SSRF)](writeups/surfer.md)
+
+## Laboratorios y Proyectos
 - [Sobre mí](about.md)
