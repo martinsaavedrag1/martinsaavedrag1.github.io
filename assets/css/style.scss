@@ -4,12 +4,12 @@
 body { line-height: 1.65; }
 .container { max-width: 980px; }
 .top-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
-.top-nav a { display: inline-block; padding: 6px 12px; border: 1px solid #30363d; border-radius: 6px; background: #161b22; color: #b5e853; text-decoration: none; font-size: 0.9rem; }
+.top-nav a { display: inline-block; padding: 6px 12px; border: 1px solid #30363d; border-radius: 6px; background: #161b22; color: #b5e853; text-decoration: none; }
 .top-nav a:hover { border-color: #b5e853; background: #1f2922; }
 .hero-box { background: #161b22; border: 1px solid #30363d; border-left: 4px solid #b5e853; border-radius: 8px; padding: 18px 20px; margin-bottom: 28px; }
 .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; margin: 16px 0 28px; }
-.card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: space-between; }
-.card:hover { border-color: #b5e853; }
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: space-between; transition: border-color 0.2s ease, transform 0.2s ease; }
+.card:hover { border-color: #b5e853; transform: translateY(-2px); }
 .card h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.05rem; }
 .card p { font-size: 0.9rem; color: #c9d1d9; margin-bottom: 12px; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
