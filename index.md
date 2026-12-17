@@ -45,6 +45,18 @@ title: Inicio
       <span class="badge">Network Defense</span>
     </div>
   </div>
+
+<div class="card">
+<div>
+  <h3><a href="writeups/lost-fortune-included.html">Lost Fortune Included &mdash; LFI &amp; PHP Wrappers</a></h3>
+  <p>An&aacute;lisis del par&aacute;metro <code>?doc=</code>, validaci&oacute;n de extensiones, omisi&oacute;n mediante wrappers PHP y remediaci&oacute;n.</p>
+</div>
+<div class="badges">
+  <span class="badge">TryHackMe</span>
+  <span class="badge">Web / LFI</span>
+  <span class="badge">PHP Wrappers</span>
+</div>
+</div>
 </div>
 
 <h2 id="labs">Labs &amp; Blue Team</h2>
