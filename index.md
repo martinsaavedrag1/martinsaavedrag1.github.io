@@ -46,65 +46,17 @@ title: Inicio
     </div>
   </div>
 
-<div class="card">
-<div>
-  <h3><a href="writeups/lost-fortune-included.html">Lost Fortune Included &mdash; LFI &amp; PHP Wrappers</a></h3>
-  <p>An&aacute;lisis del par&aacute;metro <code>?doc=</code>, validaci&oacute;n de extensiones, omisi&oacute;n mediante wrappers PHP y remediaci&oacute;n.</p>
-</div>
-<div class="badges">
-  <span class="badge">TryHackMe</span>
-  <span class="badge">Web / LFI</span>
-  <span class="badge">PHP Wrappers</span>
-</div>
-</div>
-
   <div class="card">
-<div>
-  <h3><a href="writeups/b1t-recovery.html">B1t Recovery &mdash; XOR &amp; Known-Plaintext</a></h3>
-  <p>An&aacute;lisis de cifrado XOR repetitivo de 4 bytes y recuperaci&oacute;n mediante texto conocido (Task 2).</p>
-</div>
-<div class="badges">
-  <span class="badge">TryHackMe</span>
-  <span class="badge">Crypto / XOR</span>
-  <span class="badge">Python</span>
-</div>
-</div>
-
-<div class="card">
-<div>
-  <h3><a href="writeups/casino-heist.html">Casino Heist &mdash; Forensics &amp; PyInstaller</a></h3>
-  <p>An&aacute;lisis de <code>stolen_jackpot.pcapng</code>, extracci&oacute;n de objetos HTTP, <em>bytecode</em> PyInstaller y descifrado AES-CBC (Task 4).</p>
-</div>
-<div class="badges">
-  <span class="badge">TryHackMe</span>
-  <span class="badge">Forensics</span>
-  <span class="badge">PyInstaller / AES</span>
-</div>
-</div>
-
-<div class="card">
-<div>
-  <h3><a href="writeups/fresh-powder-dac.html">Fresh Powder &mdash; Detection-as-Code</a></h3>
-  <p>Ajuste y validaci&oacute;n de reglas Sigma a Splunk SPL (PRs #1&ndash;#5) frente a incidentes y rutinas (Task 5).</p>
-</div>
-<div class="badges">
-  <span class="badge">TryHackMe</span>
-  <span class="badge">Sigma / Splunk</span>
-  <span class="badge">Detection-as-Code</span>
-</div>
-</div>
-
-<div class="card">
-<div>
-  <h3><a href="writeups/agent-p.html">Agent P &mdash; Arquitectura y Permisos</a></h3>
-  <p>Relevamiento de servicios, permisos de archivos/grupos y segmentaci&oacute;n del entorno (Task 6).</p>
-</div>
-<div class="badges">
-  <span class="badge">TryHackMe</span>
-  <span class="badge">Audit / Architecture</span>
-  <span class="badge">Linux</span>
-</div>
-</div>
+    <div>
+      <h3><a href="writeups/lost-fortune-included.html">Overflow The Jackpot &mdash; Sala Completa (Tasks 2&ndash;6)</a></h3>
+      <p>Recorrido integral de la sala: XOR repetitivo, LFI y <em>wrappers</em> PHP, an&aacute;lisis forense/PyInstaller, Sigma/Splunk y arquitectura del entorno.</p>
+    </div>
+    <div class="badges">
+      <span class="badge">TryHackMe</span>
+      <span class="badge">Multi-Domain CTF</span>
+      <span class="badge">Blue &amp; Red Team</span>
+    </div>
+  </div>
 </div>
 
 <h2 id="labs">Labs &amp; Blue Team</h2>
