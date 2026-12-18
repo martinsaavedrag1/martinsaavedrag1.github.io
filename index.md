@@ -48,7 +48,7 @@ title: Inicio
 
   <div class="card">
     <div>
-      <h3><a href="writeups/lost-fortune-included.html">Overflow The Jackpot &mdash; Sala Completa (Tasks 2&ndash;6)</a></h3>
+      <h3><a href="writeups/overflow-the-jackpot.html">Overflow The Jackpot &mdash; Sala Completa (Tasks 2&ndash;6)</a></h3>
       <p>Recorrido integral de la sala: XOR repetitivo, LFI y <em>wrappers</em> PHP, an&aacute;lisis forense/PyInstaller, Sigma/Splunk y arquitectura del entorno.</p>
     </div>
     <div class="badges">
